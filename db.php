@@ -1,6 +1,6 @@
 <?php
-$host = 'localhost';
-$dbname = 'truebeauty_market';
+$host = '';
+$dbname = '';
 $username = ''; // Ton utilisateur par défaut
 $password = '';     // Ton mot de passe par défaut
 
